@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+  box-sizing: border-box;
+}
+
+.home-banner{
+    min-height: 60vh;
+    background-image: url('img/slider2.jpg');
+    background-repeat: no-repeat ;
+    background-size: cover;
+      align-content: center;
+}
+.content{
+    background-color: rgba(255, 0, 0, 0.463);
+    border-radius: 10px;
+    backdrop-filter: blur(3px);
+}
+
+.contact-section {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  height: 100vh;
+  padding: 20px;           /* mobile screen e margin */
+}
+
+
+.contact-form {
+  max-width: 500px;  /* maximum width */
+  width: 100%;       /* screen chhoto hole responsive hobe */
+  margin: 0 20px;    /* screen edge theke kichu gap */
+}
+
+
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.contact-form button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.contact-form button:hover {
+  background-color: #45a049;
+}
+
+.contact-info {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.contact-info p {
+  margin: 5px 0;
+}
+
+/* Drag and drop file upload */
+.file-drop-area {
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+  padding: 20px;
+  text-align: center;
+  margin: 8px 0;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.file-drop-area.dragover {
+  border-color: #4CAF50;
+}
+
+.file-drop-area input {
+  display: none;
+}

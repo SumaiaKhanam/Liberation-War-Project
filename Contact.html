@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <!--Custom CSS Link-->
+    <link rel="stylesheet" href="style.css">
+    <!--Bootstrap CSS Link-->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+   <header>
+    <nav class="navbar navbar-expand-lg bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="#">1971</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="Home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Document.html">Documents</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Interviews.html">Interviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="Photographs.html">Photographs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-danger" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+</header>
+
+
+
+<section class="contact-section py-5">
+    <div class="contact-form ">
+    <h2>Contact Us</h2>
+    <form action="/submit-form" method="post" enctype="multipart/form-data">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="text" name="subject" placeholder="Subject" required>
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <input type="file" name="file">
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="contact-info">
+      <p>Email: archive@example.com</p>
+      <p>Phone: +1 (123) 456-7890</p>
+      <p>Address: 123 Archive Lane, City, State, ZIP</p>
+    </div>
+  </div>
+</section>
+
+
+  
+     
+
+    <footer class="bg-dark py-1">
+        <div class="container">
+            <p class="text-center text-light m-0">@Copyright 2025</p>
+        </div>
+    </footer>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
